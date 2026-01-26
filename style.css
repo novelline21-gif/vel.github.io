@@ -1,145 +1,49 @@
-/* =====================
-   CSS LAMA (DESKTOP)
-===================== */
-
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-  font-family: Arial, sans-serif;
-}
-
+/* ======================
+   GLOBAL STYLE (LAMA)
+====================== */
 body {
-  background: #0b0b0b;
-  color: white;
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background-color: #000;
+    color: #fff;
 }
 
-/* HERO */
-.hero {
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: center;
-  text-align: center;
-  padding: 40px;
-}
-
-.hero h1 {
-  font-size: 48px;
-  margin-bottom: 10px;
-}
-
-.hero h1 span {
-  color: #ff5fa2;
-}
-
-.hero p {
-  font-size: 18px;
-  margin-bottom: 25px;
-}
-
-/* BUTTON */
-.hire-btn {
-  background: #ff5fa2;
-  color: black;
-  padding: 12px 30px;
-  border-radius: 30px;
-  text-decoration: none;
-  font-weight: bold;
-}
-
-/* ABOUT */
+/* ======================
+   ABOUT SECTION
+====================== */
 .about {
-  padding: 80px 100px;
-}
-
-.about h2 {
-  color: #ff5fa2;
-  margin-bottom: 20px;
-  text-align: center;
-}
-
-.about p {
-  font-size: 16px;
-  line-height: 1.7;
-  text-align: center;
-}
-
-/* WORKS */
-.works {
-  padding: 80px 100px;
-  text-align: center;
-}
-
-.cards {
-  display: flex;
-  gap: 30px;
-  justify-content: center;
-  margin-top: 40px;
-}
-
-.card {
-  background: #1a1a1a;
-  padding: 30px;
-  border-radius: 18px;
-  min-width: 200px;
-  text-decoration: none;
-  color: white;
-  font-size: 18px;
-  transition: 0.3s;
-}
-
-.card:hover {
-  background: #ff5fa2;
-  color: black;
-}
-
-/* =====================
-   CSS RESPONSIVE (HP)
-===================== */
-
-@media (max-width: 768px) {
-
-  /* HERO */
-  .hero {
-    padding: 30px 20px;
-  }
-
-  .hero h1 {
-    font-size: 30px;
-  }
-
-  .hero p {
-    font-size: 15px;
-  }
-
-  .hire-btn {
-    width: 100%;
+    padding: 100px 20px;
     text-align: center;
-  }
+}
 
-  /* ABOUT */
-  .about {
-    padding: 50px 20px;
-  }
+/* Judul About */
+.about h2 {
+    color: #ff69b4;
+    font-size: 36px;
+    margin-bottom: 30px;
+}
 
-  .about p {
-    font-size: 14px;
-  }
+/* Paragraf (GABUNGAN LAMA + BARU) */
+.about p {
+    max-width: 750px;       /* biar teks tidak kepanjangan */
+    margin: 10px auto;      /* jarak antar paragraf */
+    font-size: 18px;
+    line-height: 1.8;       /* jarak baris */
+    color: #ffffff;
+}
 
-  /* WORKS */
-  .works {
-    padding: 50px 20px;
-  }
+/* Animasi halus (opsional tapi cakep 💖) */
+.about p {
+    animation: fadeUp 1s ease forwards;
+}
 
-  .cards {
-    flex-direction: column;
-    gap: 15px;
-  }
-
-  .card {
-    width: 100%;
-    font-size: 16px;
-  }
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
 }

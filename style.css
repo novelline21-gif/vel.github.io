@@ -1,159 +1,145 @@
-/* ================= RESET ================= */
+/* =====================
+   CSS LAMA (DESKTOP)
+===================== */
+
 * {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-    font-family: 'Poppins', sans-serif;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
 }
 
 body {
-    background-color: #0d0d0d;
-    color: white;
+  background: #0b0b0b;
+  color: white;
 }
 
-/* ================= NAVBAR ================= */
-nav {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding: 15px 50px;
-    background: black;
-    position: sticky;
-    top: 0;
-    z-index: 10;
-}
-
-.logo {
-    color: #ff69b4;
-}
-
-nav ul {
-    display: flex;
-    gap: 20px;
-}
-
-nav ul li {
-    list-style: none;
-}
-
-nav ul li a {
-    text-decoration: none;
-    color: white;
-    transition: 0.3s;
-}
-
-nav ul li a:hover {
-    color: #ff69b4;
-}
-
-/* ================= HERO ================= */
+/* HERO */
 .hero {
-    height: 100vh;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    text-align: center;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 40px;
 }
 
-.hero h2 {
-    font-size: 3rem;
+.hero h1 {
+  font-size: 48px;
+  margin-bottom: 10px;
 }
 
-.pink {
-    color: #ff69b4;
+.hero h1 span {
+  color: #ff5fa2;
 }
 
 .hero p {
-    margin: 15px 0;
-    font-size: 1.2rem;
+  font-size: 18px;
+  margin-bottom: 25px;
 }
 
-/* ================= BUTTON ================= */
-.btn {
-    padding: 12px 30px;
-    border: none;
-    background: #ff69b4;
-    color: black;
-    border-radius: 30px;
-    cursor: pointer;
-    transition: 0.3s;
-    font-weight: 500;
-}
-
-.btn:hover {
-    transform: scale(1.1);
-    box-shadow: 0 0 20px #ff69b4;
-}
-
-/* tombol hire me (link instagram) */
+/* BUTTON */
 .hire-btn {
-    text-decoration: none;
-    display: inline-block;
+  background: #ff5fa2;
+  color: black;
+  padding: 12px 30px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: bold;
 }
 
-/* ================= SECTION ================= */
-.section {
-    padding: 80px 50px;
-    text-align: center;
+/* ABOUT */
+.about {
+  padding: 80px 100px;
 }
 
-.section h2 {
-    margin-bottom: 20px;
-    color: #ff69b4;
+.about h2 {
+  color: #ff5fa2;
+  margin-bottom: 20px;
+  text-align: center;
 }
 
-/* ================= PORTFOLIO ================= */
-.card-container {
-    display: flex;
-    justify-content: center;
-    gap: 30px;
-    flex-wrap: wrap;
-    margin-top: 30px;
+.about p {
+  font-size: 16px;
+  line-height: 1.7;
+  text-align: center;
 }
 
-/* link pembungkus card */
-.card-link {
-    text-decoration: none;
-    color: white;
+/* WORKS */
+.works {
+  padding: 80px 100px;
+  text-align: center;
 }
 
-/* ================= CARD ================= */
+.cards {
+  display: flex;
+  gap: 30px;
+  justify-content: center;
+  margin-top: 40px;
+}
+
 .card {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 10px;
-
-    background: #1a1a1a;
-    padding: 30px;
-    width: 220px;
-    border-radius: 20px;
-    cursor: pointer;
-
-    /* animasi scroll (lama) */
-    opacity: 0;
-    transform: translateY(40px);
-    transition: 0.6s;
+  background: #1a1a1a;
+  padding: 30px;
+  border-radius: 18px;
+  min-width: 200px;
+  text-decoration: none;
+  color: white;
+  font-size: 18px;
+  transition: 0.3s;
 }
 
-/* hover card */
 .card:hover {
-    transform: translateY(-8px) scale(1.05);
-    box-shadow: 0 0 25px #ff69b4;
+  background: #ff5fa2;
+  color: black;
 }
 
-/* teks di card */
-.card span {
-    font-size: 1.1rem;
-    font-weight: 500;
-}
+/* =====================
+   CSS RESPONSIVE (HP)
+===================== */
 
-/* ================= FOOTER ================= */
-footer {
-    background: black;
-    padding: 15px;
+@media (max-width: 768px) {
+
+  /* HERO */
+  .hero {
+    padding: 30px 20px;
+  }
+
+  .hero h1 {
+    font-size: 30px;
+  }
+
+  .hero p {
+    font-size: 15px;
+  }
+
+  .hire-btn {
+    width: 100%;
     text-align: center;
-    font-size: 0.9rem;
-    margin-top: 50px;
+  }
+
+  /* ABOUT */
+  .about {
+    padding: 50px 20px;
+  }
+
+  .about p {
+    font-size: 14px;
+  }
+
+  /* WORKS */
+  .works {
+    padding: 50px 20px;
+  }
+
+  .cards {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .card {
+    width: 100%;
+    font-size: 16px;
+  }
 }
